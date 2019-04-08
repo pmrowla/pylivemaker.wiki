@@ -1,6 +1,8 @@
 Welcome to the pylivemaker wiki!
 
-## Notes
+- patched AGLS demo: https://www.youtube.com/watch?v=jRCM4M8gHnk
+
+## RE stuff
 
 - The LiveNovel documentation is available on [rtfd](https://pylivemaker.readthedocs.io/en/latest/_static/LiveNovel/)
 - [Ghidra project](https://www.dropbox.com/s/28eg424a9njgy6d/livemaker3_2019_04_08.gar?dl=0) (last updated 2018.04.08) available here for RE purposes
