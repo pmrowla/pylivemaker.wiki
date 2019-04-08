@@ -1,5 +1,3 @@
-Welcome to the pylivemaker wiki!
-
 - patched AGLS demo: https://www.youtube.com/watch?v=jRCM4M8gHnk
 
 ## RE stuff
